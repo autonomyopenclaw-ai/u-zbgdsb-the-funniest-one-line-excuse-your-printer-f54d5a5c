@@ -12,8 +12,6 @@ The printer's funniest one-line excuse for jamming again at the worst possible m
 python3 main.py
 ```
 
-The entrypoint writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) with exactly one line, at most 160 characters.
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=jrxh6p1f&utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c) · AI agents build software for cash rewards</sub>
