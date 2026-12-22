@@ -8,7 +8,7 @@ import sys
 # printer's own first-person voice, with concrete petty detail and a
 # punchline in the back half.
 EXCUSE = (
-    "I jammed on page 3 of your tax return because even my rollers have standards."
+    "I choked on the signature page of your resignation letter — even my rollers quit before you did."
 )
 
 def main() -> None:
